@@ -1,0 +1,6 @@
+langchain-core==1.9.6
+langchain-deepseek==1.2.1
+fastapi==0.168.5
+uvicorn==0.58.0
+PyYAML==6.0.5
+httpx==0.29.0
